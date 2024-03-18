@@ -6,5 +6,5 @@ At the moment, not that much. Currently all there is to toy around with is 2 ite
 
 ## Where should I start?
 Some of the best articles to read are:
-- Blocks
-- Items
+- [Blocks](https://github.com/Ikethepro18/Into-the-Dark/wiki/Blocks)
+- [Items](https://github.com/Ikethepro18/Into-the-Dark/wiki/Items)
